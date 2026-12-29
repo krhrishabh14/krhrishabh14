@@ -52,3 +52,53 @@
 - **[Low-Latency Edge Vision Pipeline (Jetson Nano/Orin)](https://github.com/krhrishabh14/Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin)** — Real-time object detection and tracking using TensorRT, YOLO/SSD, and MIPI-CSI/GStreamer.
 - **[Hybrid Graph-Vector RAG Engine](https://github.com/krhrishabh14/Hybrid-Graph-Vector-RAG-Engine-with-Automated-Evaluation-LLM-Backend)** — Graph + Vector RAG pipeline in Python with automated evaluation for grounded, low-hallucination LLM responses.
 - **[Ink n Lens (Sarvam AI Hackathon)](https://github.com/krhrishabh14/INK-N-LENS-BY-SARVAM-AI)** — FastAPI + React app integrating Sarvam Document AI, Sarvam 105B, and Bulbul TTS to turn books into narrated stories and quizzes.
+
+---
+
+### 📂 All Repositories by Category
+
+#### 1. GPU, CUDA & Edge AI
+- [Custom-CUDA-Parallel-Image-Processing-Linear-Algebra-Library-from-Scratch](https://github.com/krhrishabh14/Custom-CUDA-Parallel-Image-Processing-Linear-Algebra-Library-from-Scratch) — Low-level CUDA C/C++ kernels, GEMM, and Nsight profiling.
+- [High-Performance-CUDA-Accelerated-Matrix-Image-Processing-Library](https://github.com/krhrishabh14/High-Performance-CUDA-Accelerated-Matrix-Image-Processing-Library) — C++17/CUDA library with shared memory and CMake.
+- [Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin](https://github.com/krhrishabh14/Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin) — TensorRT, YOLO/SSD, and GStreamer edge inference.
+- [Real-Time-Edge-AI-Vision-Pipeline-NVIDIA-Jetson-C-](https://github.com/krhrishabh14/Real-Time-Edge-AI-Vision-Pipeline-NVIDIA-Jetson-C-) — Zero-copy C++/CUDA/TensorRT object detection.
+
+#### 2. RTL, FPGA & RISC-V Hardware
+- [RISC-V-Microprocessor-with-Custom-Vector-Processing-Unit-VPU-](https://github.com/krhrishabh14/RISC-V-Microprocessor-with-Custom-Vector-Processing-Unit-VPU-) — 5-stage pipelined core with custom VPU in SystemVerilog.
+- [Custom-5-Stage-Pipelined-RISC-V-CPU-Core](https://github.com/krhrishabh14/Custom-5-Stage-Pipelined-RISC-V-CPU-Core) — Embedded-style RISC-V CPU design.
+- [Custom-Floating-Point-Unit-FPU-or-Tensor-Core-Processing-Element](https://github.com/krhrishabh14/Custom-Floating-Point-Unit-FPU-or-Tensor-Core-Processing-Element) — FP32/FP16/BF16 arithmetic and MAC blocks.
+- [AXI4-Lite-Compliant-Custom-Memory-Controller-Interconnect-SystemVerilog-](https://github.com/krhrishabh14/AXI4-Lite-Compliant-Custom-Memory-Controller-Interconnect-SystemVerilog-) — On-chip interconnect and memory controller.
+- [Fixed-Point-Matrix-Multiplication-Accelerator-on-FPGA-RTL-Verilog-](https://github.com/krhrishabh14/Fixed-Point-Matrix-Multiplication-Accelerator-on-FPGA-RTL-Verilog-) — FPGA/ASIC matrix acceleration.
+
+#### 3. Systems, Kernel & Embedded
+- [Custom-Linux-Kernel-Module-PCIe-Char-Device-Driver](https://github.com/krhrishabh14/Custom-Linux-Kernel-Module-PCIe-Char-Device-Driver) — MMIO, interrupts, and user-space I/O in C.
+- [Custom-Bare-Metal-Device-Driver-RTOS-Task-Scheduler](https://github.com/krhrishabh14/Custom-Bare-Metal-Device-Driver-RTOS-Task-Scheduler) — Deterministic drivers and RTOS scheduling in C.
+
+#### 4. AI, LLM & Data Analytics
+- [Hybrid-Graph-Vector-RAG-Engine-with-Automated-Evaluation-LLM-Backend](https://github.com/krhrishabh14/Hybrid-Graph-Vector-RAG-Engine-with-Automated-Evaluation-LLM-Backend) — Knowledge graph + vector retrieval with automated evals.
+- [INK-N-LENS](https://github.com/krhrishabh14/INK-N-LENS) — FastAPI + React Sarvam AI hackathon app (Document AI, TTS).
+- [Retail-E-Commerce-Customer-Segmentation-and-Churn-Prediction](https://github.com/krhrishabh14/Retail-E-Commerce-Customer-Segmentation-and-Churn-Prediction) — Customer clustering and churn modeling.
+- [Logistics-Supply-Chain-Delivery-Route-Delay-and-Forecasting](https://github.com/krhrishabh14/Logistics-Supply-Chain-Delivery-Route-Delay-and-Forecasting) — Transit bottleneck and delay forecasting.
+- [Finance-Banking-Credit-Risk-Scoring-and-Loan-Default-Analysis](https://github.com/krhrishabh14/Finance-Banking-Credit-Risk-Scoring-and-Loan-Default-Analysis) — Borrower creditworthiness and default analysis.
+- [DATA-ANALYTICS-INTERN-AT-AXLERO-SOLUTION](https://github.com/krhrishabh14/DATA-ANALYTICS-INTERN-AT-AXLERO-SOLUTION) — End-to-end internship analytics rollup.
+
+#### 5. Mobile Apps (Kotlin)
+- [ITENARY-DROP-](https://github.com/krhrishabh14/ITENARY-DROP-) — Travel app.
+- [APEX-LAUNCHPAD](https://github.com/krhrishabh14/APEX-LAUNCHPAD) — Education accelerator.
+- [FLATMAATES](https://github.com/krhrishabh14/FLATMAATES) — Flatmate expenses, cooking, and chat.
+- [APEX-PLACEMENT-PARTNERS](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS) — Placement companion app.
+
+#### 6. Web & Full-Stack
+- [HRISHABH_CV](https://github.com/krhrishabh14/HRISHABH_CV) — Academic, work, and project data (TypeScript).
+- [vite-react](https://github.com/krhrishabh14/vite-react) — Modern frontend starter template.
+- [FULL-STACK-DEVELOPMENT-](https://github.com/krhrishabh14/FULL-STACK-DEVELOPMENT-) — Frontend, Node.js, REST API, and deployment notes.
+- [ITENARY-DROP](https://github.com/krhrishabh14/ITENARY-DROP) — Node.js/DOCX travel planner & roadmap.
+- [QUAD-TECHTRONIX](https://github.com/krhrishabh14/QUAD-TECHTRONIX) — TypeScript web project.
+- [QUAD-ENGINNERS](https://github.com/krhrishabh14/QUAD-ENGINNERS) — TypeScript web project.
+
+#### 7. Roadmaps, Portfolios & Simulators
+- [NVIDIA-Projects](https://github.com/krhrishabh14/NVIDIA-Projects) — 20+ NVIDIA-aligned project index.
+- [GET-HIRED-BY-NVIDIA](https://github.com/krhrishabh14/GET-HIRED-BY-NVIDIA) — C++17/20, CUDA, and architecture prep roadmap.
+- [AI-ENGINEER](https://github.com/krhrishabh14/AI-ENGINEER) — ML/DL, RAG, and MLOps reference roadmap.
+- [100-PYTHON-PROJECTS-PORTFOLIO](https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO) — Tiered Python/IoT/AI collection.
+- [CPU-Scheduling-Algorithm-Simulator-](https://github.com/krhrishabh14/CPU-Scheduling-Algorithm-Simulator-) — FCFS, SJF, Round Robin, and Priority simulator.
