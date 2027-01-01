@@ -51,7 +51,7 @@
 - **[RISC-V Microprocessor with Custom VPU](https://github.com/krhrishabh14/RISC-V-Microprocessor-with-Custom-Vector-Processing-Unit-VPU-)** — 5-stage pipelined RISC-V core in Verilog/SystemVerilog with a custom Vector Processing Unit for MAC/matrix acceleration.
 - **[Low-Latency Edge Vision Pipeline (Jetson Nano/Orin)](https://github.com/krhrishabh14/Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin)** — Real-time object detection and tracking using TensorRT, YOLO/SSD, and MIPI-CSI/GStreamer.
 - **[Hybrid Graph-Vector RAG Engine](https://github.com/krhrishabh14/Hybrid-Graph-Vector-RAG-Engine-with-Automated-Evaluation-LLM-Backend)** — Graph + Vector RAG pipeline in Python with automated evaluation for grounded, low-hallucination LLM responses.
-- **[Ink n Lens (Sarvam AI Hackathon)](https://github.com/krhrishabh14/INK-N-LENS-BY-SARVAM-AI)** — FastAPI + React app integrating Sarvam Document AI, Sarvam 105B, and Bulbul TTS to turn books into narrated stories and quizzes.
+- **[Ink n Lens (Sarvam AI Hackathon)](https://github.com/krhrishabh14/INK-N-LENS)** — FastAPI + React app integrating Sarvam Document AI, Sarvam 105B, and Bulbul TTS to turn books into narrated stories and quizzes.
 
 ---
 
@@ -83,18 +83,16 @@
 - [DATA-ANALYTICS-INTERN-AT-AXLERO-SOLUTION](https://github.com/krhrishabh14/DATA-ANALYTICS-INTERN-AT-AXLERO-SOLUTION) — End-to-end internship analytics rollup.
 
 #### 5. Mobile Apps (Kotlin)
-- [ITENARY-DROP-](https://github.com/krhrishabh14/ITENARY-DROP-) — Travel app.
-- [APEX-LAUNCHPAD](https://github.com/krhrishabh14/APEX-LAUNCHPAD) — Education accelerator.
-- [FLATMAATES](https://github.com/krhrishabh14/FLATMAATES) — Flatmate expenses, cooking, and chat.
-- [APEX-PLACEMENT-PARTNERS](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS) — Placement companion app.
+- [ITINERARY-DROP](https://github.com/krhrishabh14/ITINERARY-DROP) — Group trip planning. [Site](https://itinerary-drop.vercel.app)
+- [APEX-LAUNCHPAD](https://github.com/krhrishabh14/APEX-LAUNCHPAD) — Interview and resume practice for engineering students. [Site](https://apex-launchpad-alpha.vercel.app)
+- [FLATMAATES](https://github.com/krhrishabh14/FLATMAATES) — Shared expenses, chores and meals for flatmates. [Site](https://flatmaates.vercel.app)
+- [APEX-PLACEMENT-PARTNERS](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS) — Career guidance and placement support, website and app. [Site](https://apex-placement-partners.vercel.app)
 
 #### 6. Web & Full-Stack
 - [HRISHABH_CV](https://github.com/krhrishabh14/HRISHABH_CV) — Academic, work, and project data (TypeScript).
-- [vite-react](https://github.com/krhrishabh14/vite-react) — Modern frontend starter template.
 - [FULL-STACK-DEVELOPMENT-](https://github.com/krhrishabh14/FULL-STACK-DEVELOPMENT-) — Frontend, Node.js, REST API, and deployment notes.
-- [ITENARY-DROP](https://github.com/krhrishabh14/ITENARY-DROP) — Node.js/DOCX travel planner & roadmap.
-- [QUAD-TECHTRONIX](https://github.com/krhrishabh14/QUAD-TECHTRONIX) — TypeScript web project.
-- [QUAD-ENGINNERS](https://github.com/krhrishabh14/QUAD-ENGINNERS) — TypeScript web project.
+- [QUAD-TECHTRONIX](https://github.com/krhrishabh14/QUAD-TECHTRONIX) — Semiconductor and electronics company site. [Site](https://quadtechtronix.xyz)
+- [QUAD-ENGINEERS](https://github.com/krhrishabh14/QUAD-ENGINEERS) — Product studio site. [Site](https://quadengineers.online)
 
 #### 7. Roadmaps, Portfolios & Simulators
 - [NVIDIA-Projects](https://github.com/krhrishabh14/NVIDIA-Projects) — 20+ NVIDIA-aligned project index.
