@@ -48,6 +48,7 @@
 
 - **[CUDA Matrix & Image Processing Library](https://github.com/krhrishabh14/High-Performance-CUDA-Accelerated-Matrix-Image-Processing-Library)**: GPU kernels in C++17 and CUDA. Tiled matrix multiplication reaches 852 GFLOPS on an RTX 2050.
 - **[GPU Functional Simulator](https://github.com/krhrishabh14/GPU-Functional-Simulator)**: a C++20 simulator of how a GPU runs threads, with warp scheduling, branch divergence and caches. Tested against an independent model on 2,000 random programs.
+- **[CUDA Memory Pool Allocator](https://github.com/krhrishabh14/CUDA-Memory-Pool-Allocator)**: a C++17 allocator that reuses GPU and pinned host memory safely across streams. About 12 times faster than `cudaMalloc` in a mixed test on an RTX 2050, and level with CUDA's own pool.
 - **[Ink n Lens](https://github.com/krhrishabh14/INK-N-LENS)**: a FastAPI and React app that turns books and PDFs into narrated stories and quizzes. [Try it](https://ink-n-lens.vercel.app)
 - **[Flat Mates](https://github.com/krhrishabh14/FLATMAATES)**: an Android app for shared expenses, chores and meals. [Site](https://flatmaates.vercel.app)
 - **[Itinerary Drop](https://github.com/krhrishabh14/ITINERARY-DROP)**: an Android app for planning group trips. [Site](https://itinerary-drop.vercel.app)
