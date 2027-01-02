@@ -55,6 +55,10 @@
 
 ### 🧰 More Projects
 
+- [Linux Character Device Driver](https://github.com/krhrishabh14/Custom-Linux-Kernel-Module-PCIe-Char-Device-Driver): a kernel module with a PCI driver that uses DMA and interrupts, tested in QEMU
+- [RISC-V with Vector Unit](https://github.com/krhrishabh14/RISC-V-Microprocessor-with-Custom-Vector-Processing-Unit-VPU-): a 5-stage RV32I core with custom vector instructions and a 4x4 MAC array, in simulation
+- [Credit Risk Scoring](https://github.com/krhrishabh14/Finance-Banking-Credit-Risk-Scoring-and-Loan-Default-Analysis): loan default models with a ROC-AUC of 0.91 on held-out loans
+- [Delivery Delay Analysis](https://github.com/krhrishabh14/Logistics-Supply-Chain-Delivery-Route-Delay-and-Forecasting): statistical tests showing that the dataset has no predictable delays
 - [CPU Scheduling Simulator](https://github.com/krhrishabh14/CPU-Scheduling-Algorithm-Simulator-): eight scheduling modes with Gantt charts, in Python
 - [Apex Placement Partners](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS): career guidance website and Android app
 - [Quad Engineers](https://github.com/krhrishabh14/QUAD-ENGINEERS) and [Quad Techtronix](https://github.com/krhrishabh14/QUAD-TECHTRONIX): company websites in React and TypeScript
@@ -63,7 +67,4 @@
 
 ### 🚧 In Progress
 
-- [Linux Character Device Driver](https://github.com/krhrishabh14/Custom-Linux-Kernel-Module-PCIe-Char-Device-Driver): basic driver written, PCIe support planned
-- [RISC-V with Vector Unit](https://github.com/krhrishabh14/RISC-V-Microprocessor-with-Custom-Vector-Processing-Unit-VPU-): vector register file written
-- [Edge Vision Pipeline for Jetson](https://github.com/krhrishabh14/Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin): early skeleton
-- [Credit Risk Scoring](https://github.com/krhrishabh14/Finance-Banking-Credit-Risk-Scoring-and-Loan-Default-Analysis) and [Delivery Delay Forecasting](https://github.com/krhrishabh14/Logistics-Supply-Chain-Delivery-Route-Delay-and-Forecasting): datasets and analysis plans
+- [Edge Vision Pipeline for Jetson](https://github.com/krhrishabh14/Low-Latency-Edge-Vision-Pipeline-on-Jetson-Nano-Orin): YOLO detection with CUDA and TensorRT, working on a laptop GPU and not yet run on a Jetson
